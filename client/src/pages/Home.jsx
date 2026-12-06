@@ -189,6 +189,19 @@ const Home = () => {
 
         <main>
           <FloorMap />
+
+          <section className="house-rules-section" aria-labelledby="house-rules-title">
+            <h2 id="house-rules-title" className="house-rules-title">Nội quy APLUS</h2>
+            <div className="house-rules-frame">
+              <img
+                src="/noiquy.jpg"
+                alt="Nội quy APLUS Hanoi"
+                className="house-rules-image"
+                loading="lazy"
+              />
+            </div>
+          </section>
+          
           <Events />
           <MenuPreview />
           <DjRoster />
