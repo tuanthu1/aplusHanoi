@@ -291,6 +291,47 @@ body {
   transform: rotate(0deg) scale(1.05) translateX(-20px);
   z-index: 3;
 }
+
+.house-rules-section {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto 70px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.house-rules-title {
+  margin: 0 0 24px;
+  color: #d4e02e;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+.house-rules-frame {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgba(212, 224, 46, 0.28);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55);
+}
+
+.house-rules-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 720px;
+  object-fit: contain;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.house-rules-frame:hover .house-rules-image {
+  transform: scale(1.015);
+  filter: brightness(1.04);
+}
+
 @media (max-width: 767px) {
   .hero-video-section {
     padding: 12px 12px 6px;
@@ -346,6 +387,21 @@ body {
     transform: rotate(-3deg);
     margin-bottom: -40px; /* Kéo ảnh trái đè xuống ảnh phải */
     z-index: 2;
+  }
+
+  .house-rules-section {
+    margin-bottom: 48px;
+    padding: 0 12px;
+  }
+
+  .house-rules-title {
+    margin-bottom: 16px;
+    font-size: 1.35rem;
+    letter-spacing: 2px;
+  }
+
+  .house-rules-frame {
+    border-radius: 16px;
   }
 
   .intro-img-right {
